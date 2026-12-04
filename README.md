@@ -89,29 +89,6 @@ E2 was not used to choose the model. In the E3 band rotations, North is the weak
 - A high monthly R² can mean the seasonal cycle was learned.
 - No result is a climate forecast, a feasibility certificate, or a plant yield.
 
-## Run the dashboard locally
-
-From the project root, with the existing environment:
-
-```text
-.venv\Scripts\python.exe -m streamlit run src\solar_site\dashboard.py
-```
-
-A new environment that only needs the app:
-
-```text
-py -3.12 -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements-dashboard.txt
-.venv\Scripts\python.exe -m streamlit run src\solar_site\dashboard.py
-```
-
-Open http://localhost:8501. The first load reads the saved tables and can take a minute.
-
-`requirements.txt` is the fuller freeze used while building the rasters and models. Re-running terrain, land cover, roads, or training needs those extra packages and the raw files, which are not in the GitHub set. Do not retrain for the submission. The saved metrics are the results.
-
-
 ## Deployed dashboard
 
-Not deployed yet. Publish only after the repository is approved.
-
-Placeholder: `https://<app-name>.streamlit.app`
+Placeholder: https://solar-site-intelligence.streamlit.app
