@@ -1,0 +1,94 @@
+{
+  "national_rows": 35666,
+  "scored_rows": 32712,
+  "audit_rows": 2954,
+  "audit_missing_solar": 2704,
+  "audit_ineligible_area": 250,
+  "duplicate_ids": 0,
+  "required_scores_missing": 0,
+  "criterion_min": {
+    "solar_score": 0.13931899999999997,
+    "terrain_score": 0.0,
+    "landcover_score": 0.0,
+    "road_score": 0.0
+  },
+  "criterion_max": {
+    "solar_score": 1.0,
+    "terrain_score": 1.0,
+    "landcover_score": 0.8,
+    "road_score": 0.9999999999999999
+  },
+  "w0_min": 7.825821181593333,
+  "w0_max": 93.33642950250001,
+  "w0_mean": 62.6962867509916,
+  "w0_median": 66.24565889530064,
+  "q33": 62.730402928806946,
+  "q67": 69.56255792253695,
+  "quantile_method": "numpy.quantile method=linear at 1/3 and 2/3",
+  "tie_rule": "W0 > q67 High; W0 < q33 Low; W0 == q33 or q67 Medium",
+  "category_counts": {
+    "High": 10904,
+    "Medium": 10904,
+    "Low": 10904
+  },
+  "high_with_excluded_flag": 162,
+  "incomplete_terrain_in_ranking": 8,
+  "low_terrain_coverage": 533,
+  "fraction_sum_max_abs_error": 2.9999999999752447e-06,
+  "source_fingerprint": {
+    "path": "C:/Users/Lenovo/Documents/Solar_Site_Intelligence/data/processed/integration/pakistan_candidate_features.csv",
+    "bytes": 17791649,
+    "md5": "a2c5254bd6ee7be53974acdef6fc07f7"
+  },
+  "spearman_w0_w1": 0.9274521753697762,
+  "spearman_w0_w2": 0.9420413805490202,
+  "spearman_w0_w3": 0.8999046139815918,
+  "spearman_w0_solar": 0.6200644248203772,
+  "top1000_overlap_w1": 746,
+  "top1000_overlap_w2": 793,
+  "top1000_overlap_w3": 815,
+  "bare60_category_changes": 5644,
+  "bare60_mean_abs_rank_change": 1942.3869528001956,
+  "bare60_mean_score_change": -2.580344041024701,
+  "wo8_category_changes_among_kept": 2,
+  "weights": {
+    "w0": {
+      "solar": 0.25,
+      "terrain": 0.25,
+      "landcover": 0.25,
+      "road": 0.25
+    },
+    "w1": {
+      "solar": 0.4,
+      "terrain": 0.25,
+      "landcover": 0.2,
+      "road": 0.15
+    },
+    "w2": {
+      "solar": 0.2,
+      "terrain": 0.35,
+      "landcover": 0.3,
+      "road": 0.15
+    },
+    "w3": {
+      "solar": 0.25,
+      "terrain": 0.2,
+      "landcover": 0.2,
+      "road": 0.35
+    }
+  },
+  "class_points": {
+    "10": 0.1,
+    "20": 0.5,
+    "30": 0.45,
+    "40": 0.2,
+    "50": 0.0,
+    "60": 0.8,
+    "70": 0.0,
+    "80": 0.0,
+    "90": 0.0,
+    "95": 0.0,
+    "100": 0.15
+  },
+  "passed": true
+}

@@ -1,0 +1,12 @@
+# Packages imported when the Streamlit dashboard starts.
+# Versions match the project environment (Python 3.12).
+# The full pipeline freeze, including rasterio and osmium, is requirements.txt.
+# Streamlit Community Cloud should use this file. The dashboard does not
+# import rasterio or osmium, and it does not open the SRTM rasters or the OSM extract.
+streamlit==1.67.0
+pandas==3.1.1
+numpy==2.5.4
+altair==6.3.0
+matplotlib==3.11.2
+pydeck==0.9.3
+pillow==13.0.0

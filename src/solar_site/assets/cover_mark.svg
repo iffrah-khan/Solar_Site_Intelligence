@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Decorative geospatial graphic: a solar disc, contour lines and layered terrain. Not a satellite image, not a data map, and not a project measurement.">
+  <defs>
+    <linearGradient id="ssi-ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#75B77A"/>
+      <stop offset="100%" stop-color="#06283A"/>
+    </linearGradient>
+    <clipPath id="ssi-sky">
+      <rect x="0" y="0" width="1280" height="520"/>
+    </clipPath>
+  </defs>
+  <rect width="1280" height="900" fill="#06283A"/>
+  <g clip-path="url(#ssi-sky)" fill="none" stroke="#91AF92" stroke-width="0.7" opacity="0.28">
+    <path d="M40 70 H1240 M40 140 H1240 M40 210 H1240 M40 280 H1240 M40 350 H1240 M40 420 H1240"/>
+    <path d="M120 20 V500 M240 20 V500 M360 20 V500 M480 20 V500 M600 20 V500 M720 20 V500 M840 20 V500 M960 20 V500 M1080 20 V500 M1200 20 V500"/>
+  </g>
+  <g fill="#91AF92" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="13" letter-spacing="1.5" opacity="0.55">
+    <text x="112" y="58">36°N</text>
+    <text x="112" y="198">30°N</text>
+    <text x="112" y="338">24°N</text>
+    <text x="228" y="492">62°E</text>
+    <text x="468" y="492">66°E</text>
+    <text x="708" y="492">70°E</text>
+    <text x="948" y="492">74°E</text>
+  </g>
+  <g fill="none" stroke="#91AF92" stroke-width="1.1" opacity="0.55">
+    <path d="M180 640 C280 560 390 500 520 548 C650 596 730 500 860 548 C980 592 1040 520 1180 560"/>
+    <path d="M150 680 C270 590 400 540 540 590 C690 644 770 540 910 590 C1030 634 1100 570 1240 600"/>
+    <path d="M120 724 C260 628 410 586 560 640 C720 698 810 590 960 642 C1080 684 1150 620 1260 648"/>
+    <path d="M210 600 C320 540 420 512 530 546 C650 584 720 520 830 552 C940 584 1000 530 1120 556"/>
+    <path d="M250 566 C350 520 440 498 540 524 C650 552 710 508 820 530 C930 552 990 512 1090 528"/>
+  </g>
+  <g fill="none" stroke="#F5A823" stroke-width="0.8" opacity="0.35">
+    <path d="M300 470 C430 390 560 360 700 400 C860 446 960 360 1120 400"/>
+    <path d="M340 500 C470 424 590 398 720 434 C870 476 960 404 1100 438"/>
+    <ellipse cx="690" cy="430" rx="210" ry="78"/>
+    <ellipse cx="690" cy="430" rx="150" ry="52"/>
+    <ellipse cx="690" cy="430" rx="92" ry="30"/>
+  </g>
+  <path d="M0 760 C160 700 240 790 400 730 C560 670 640 760 820 710 C980 664 1080 750 1280 690 V900 H0 Z" fill="#041E2C"/>
+  <path d="M0 790 C180 740 280 830 460 770 C640 710 740 810 940 760 C1100 720 1180 800 1280 750 V900 H0 Z" fill="url(#ssi-ridge)"/>
+  <path d="M0 830 C200 800 320 870 500 824 C700 772 820 860 1040 820 C1160 796 1220 846 1280 820 V900 H0 Z" fill="#06283A"/>
+  <path d="M80 742 L160 690 L210 724 L280 648 L340 710 L410 640 L470 700 L540 612 L610 688 L690 600 L760 676 L840 590 L910 668 L990 620 L1060 690 L1140 640 L1220 704 L1280 670" fill="none" stroke="#91AF92" stroke-width="1.4" opacity="0.7"/>
+  <g fill="none" stroke="#F5A823" stroke-linecap="round">
+    <path d="M1010 78 V118" stroke-width="1.4" opacity="0.8"/>
+    <path d="M1010 302 V342" stroke-width="1.4" opacity="0.55"/>
+    <path d="M878 210 H918" stroke-width="1.4" opacity="0.7"/>
+    <path d="M1102 210 H1142" stroke-width="1.4" opacity="0.7"/>
+    <path d="M916 116 L944 144" stroke-width="1.2" opacity="0.65"/>
+    <path d="M1076 276 L1104 304" stroke-width="1.2" opacity="0.4"/>
+    <path d="M1104 116 L1076 144" stroke-width="1.2" opacity="0.65"/>
+    <path d="M944 276 L916 304" stroke-width="1.2" opacity="0.4"/>
+  </g>
+  <circle cx="1010" cy="210" r="132" fill="none" stroke="#91AF92" stroke-width="0.8" stroke-dasharray="2 7" opacity="0.7"/>
+  <circle cx="1010" cy="210" r="104" fill="none" stroke="#75B77A" stroke-width="1.6" opacity="0.85"/>
+  <circle cx="1010" cy="210" r="78" fill="none" stroke="#F5A823" stroke-width="0.8" opacity="0.9"/>
+  <circle cx="1010" cy="210" r="150" fill="#F5A823" opacity="0.14"/>
+  <circle cx="1010" cy="210" r="58" fill="#FF7A3D"/>
+  <circle cx="992" cy="194" r="22" fill="#F5F0E6" opacity="0.28"/>
+  <path d="M930 250 C820 310 760 280 680 340 C560 430 520 390 420 460 C300 546 260 520 160 590" fill="none" stroke="#F5A823" stroke-width="1.2" opacity="0.7"/>
+  <path d="M948 268 C850 330 790 300 710 356 C600 438 540 410 450 470" fill="none" stroke="#F5A823" stroke-width="0.7" opacity="0.55"/>
+  <g fill="#F5A823">
+    <path d="M690 430 l4 2.2 -4 2.2 -4 -2.2 z"/>
+    <path d="M520 548 l3.4 1.8 -3.4 1.8 -3.4 -1.8 z"/>
+    <path d="M840 552 l3.4 1.8 -3.4 1.8 -3.4 -1.8 z"/>
+    <path d="M360 640 l3 1.6 -3 1.6 -3 -1.6 z"/>
+    <path d="M1040 560 l3 1.6 -3 1.6 -3 -1.6 z"/>
+  </g>
+  <g stroke="#F5F0E6" stroke-width="0.6" opacity="0.45">
+    <path d="M690 434 V456"/>
+    <path d="M520 552 V572"/>
+    <path d="M840 556 V574"/>
+  </g>
+</svg>
