@@ -1,0 +1,3 @@
+dashboard url to open instead of presentation:
+
+https://solar-site-intelligence.streamlit.app/
